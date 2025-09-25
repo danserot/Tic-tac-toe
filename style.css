@@ -1,0 +1,42 @@
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  color: #333;
+  margin: 0 0;
+}
+.cell {
+  transition: background 0.2s, box-shadow 0.2s;
+  background: #fff;
+  width: 75px;
+  height: 75px;
+  border: 2px solid;
+  box-shadow: 0 0 0 2px;
+  line-height: 75px;
+  font-size: 50px;
+  cursor: pointer;
+}
+#gameContainer {
+  font-family: "Permanent Marker", cursive;
+  text-align: center;
+}
+
+#cellContainer {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+
+  margin: auto;
+  width: 225px;
+}
+#restartBtn {
+  font-family: "Permanent Marker", cursive;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  border: 1px solid #000000;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.3s;
+}
+#restartBtn:hover {
+  background-color: #99a29ace;
+}
